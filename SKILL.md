@@ -157,7 +157,7 @@ If a source is unavailable, errors, or is only partly readable, keep going with 
 Use the plan folder and impact log file from the owner's profile:
 
 - **Plan folder:** save each plan as `YYYY-MM-DD-plan.md` (Monday's date).
-- **Impact log file:** add last week's rows to this file; never rewrite or delete earlier rows.
+- **Impact log file:** add last week's rows to this file; never rewrite or delete earlier rows, except to add a missing column as described under **Impact log rules**.
 
 Setup creates both. If the owner declined storage during Setup, or the profile is unconfirmed, don't write any files: show the plan in chat only and add "Impact log not saved: storage not set" to the Coverage line.
 
@@ -364,7 +364,9 @@ Totals last week: <n> per type in {{session_types}} · <n> new opportunities men
 - Use only numbers and opportunities that appear in the sources. If attendee count or opportunity details aren't available, write "Not found." Don't estimate.
 - "Follow-up sent?" is Yes (with date), No (and a matching follow-up task exists in P1), or Unclear.
 - This table is the raw data for the fiscal-year baseline, so consistency week to week matters more than polish. Keep the same columns every week.
-- If the profile has an impact log file, add one row per session with the same columns plus a `Week of` column. Before adding a row, check whether the file already has a row for the same session (same date, meeting, and partner). Add only the sessions that are missing, so a rerun doesn't create duplicates but can still add sessions an earlier run missed.
+- If the profile has an impact log file, add one row per session. A new file's header is `Week of` followed by the columns of the table above. In an existing file, read the header first and put each value under the header with the same name, in the header's order.
+- If the existing header lacks one of these columns (for example, a log created before the `Source` column existed), add it at the end of the header and separator rows and add a `Not recorded` cell to the end of every earlier row, so the table stays uniform. Change nothing else in earlier rows.
+- If the existing header has a column this skill doesn't define, or is missing `Week of` or `Date`, don't write to the file: show the rows in chat and add "Impact log not saved: header doesn't match" to the Coverage line. Before adding a row, check whether the file already has a row for the same session (same date, meeting, and partner). Add only the sessions that are missing, so a rerun doesn't create duplicates but can still add sessions an earlier run missed.
 
 ### Example tasks
 
