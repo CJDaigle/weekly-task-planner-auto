@@ -250,7 +250,7 @@ This step is what makes the list trustworthy. Skipping it fills the list with wo
 
 ## Step 5: Carry over open items from the last plan
 
-If a plan from last week exists in the plan folder, read it. For every P1–P3 task, Could take item, and "Needs a decision" item in it:
+Read the most recent plan in the plan folder from before this week (usually last week's; if a week was skipped, the latest earlier one). For every P1–P3 task, Overflow item, Could take item, and "Needs a decision" item in it:
 
 - Run the Step 4 check against the current mail, spaces, and meetings.
 - If it's still open, carry it into this week's plan, keep its original source, and add "Carried over from <date>". A carried-over commitment whose due date has passed is "overdue."
@@ -287,7 +287,7 @@ Assign priority with the shared rules plus the owner's rules:
   - Everything in `{{p3_rules}}`.
   - Tasks tagged **Other** (internal admin, work outside `{{job_focus}}`) with no deadline and no one waiting.
 
-When a task fits none of these, use the goals: a task that supports a goal and involves a strategic partner or an account in `{{scope}}` is P2; any other task that supports a goal is P3.
+When a task fits none of these, use the goals: a task that supports a goal and involves a strategic partner or an account in `{{scope}}` is P2; any other task that supports a goal is P3. A task that supports no goal but has a partner or customer waiting on the owner (Assigned or Self-committed) is P2; anything else is P3.
 
 **Could take** items: put them in the P-lists only when they support a goal with a **strategic** partner (one on the owner's partner list in memory) or an account in `{{scope}}`, and then no higher than P2, because no one is waiting on the owner yet. All other Could take items go in the "Could take on" section, so the owner can decide whether to volunteer.
 
@@ -334,8 +334,8 @@ In the Coverage line, mark each source **✓** (fully read), **partial** (with w
 |---|---|---|---|---|---|
 
 ## Impact log (last week)
-| Date | Partner | Account or end customer | Type | Campaign | Attendees (ext/Cisco) | Opportunities mentioned | Follow-up sent? |
-|---|---|---|---|---|---|---|---|
+| Date | Partner | Account or end customer | Type | Campaign | Attendees (ext/Cisco) | Opportunities mentioned | Follow-up sent? | Source |
+|---|---|---|---|---|---|---|---|---|
 
 Totals last week: <n> per type in {{session_types}} · <n> new opportunities mentioned
 
@@ -364,7 +364,7 @@ Totals last week: <n> per type in {{session_types}} · <n> new opportunities men
 - Use only numbers and opportunities that appear in the sources. If attendee count or opportunity details aren't available, write "Not found." Don't estimate.
 - "Follow-up sent?" is Yes (with date), No (and a matching follow-up task exists in P1), or Unclear.
 - This table is the raw data for the fiscal-year baseline, so consistency week to week matters more than polish. Keep the same columns every week.
-- If the profile has an impact log file, add one row per session with the same columns plus a `Week of` column. Before adding, check that rows for that week aren't already in the file, so running the skill twice doesn't create duplicates.
+- If the profile has an impact log file, add one row per session with the same columns plus a `Week of` column. Before adding a row, check whether the file already has a row for the same session (same date, meeting, and partner). Add only the sessions that are missing, so a rerun doesn't create duplicates but can still add sessions an earlier run missed.
 
 ### Example tasks
 
